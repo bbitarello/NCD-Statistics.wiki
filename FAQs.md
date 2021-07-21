@@ -75,3 +75,8 @@ NCD encompasses two tests described in [our paper](https://academic.oup.com/gbe/
 # What is the target frequency? Can I just use 0.5?
 
 Because NCD focuses on long-term balancing selection, we assume that allele frequencies have achieved an equilibrium. Our simulations of balancing selection in msms reflect that. Assuming, for example, a bi-allelic locus under symmetric overdominance (heterozygote advantage), both homozygotes have equal relative fitness. The frequency equilibrium is then 0.5. Any deviation from such perfect symmetry (i.e, one homozygotes has high relative fitness than the other) will lead to frequency equilibria $\neq$0.5. That is why we also explored other frequency equilibria (0.4, 0.3) and verified if we hadpower to detect those instances when using a target frequency of 0.5 in the NCD equation. Under ideal scenarios (very long-term selection), NCD2(tf=0.5) does a good job at detecting instances where frequency equilibrium is 0.4 or even 0.3. So in principle you can just use 0.5. If you have performed simulations and want to do a more thorough analysis, you could also consider looking at 0.4 or 0.3, because matching target frequency and frequency equilibrium will always lead to less false positives (see table 2 in our [paper](https://academic.oup.com/gbe/article/10/3/939/4938688?login=true)).
+
+
+# I am still having trouble. Can I email you?
+
+Yes, you can. Please be as precise as you can in your question. If there's some kind of R error, please send the script you're using. I cannot guarantee to reply immediately, though. In any case, I will probably add your question (without your name) to this wiki so that it benefits others. bbitarello [at] brynmawr [dot] edu
