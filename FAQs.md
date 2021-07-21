@@ -1,4 +1,4 @@
-#FAQ
+# FAQ
 
 *Do I really need to run simulations to use NCD?*
 
