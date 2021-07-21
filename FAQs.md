@@ -63,6 +63,6 @@ Simulations allow for a less arbitrary approach, while outlier approaches are fr
 Yes! [Here](https://github.com/bbitarello/NCD-Statistics/blob/master/simulations/msms_commands.txt) they are. 
 
 
-# Is NCD a summary statistic? Why not use a more elaborate model, or machine learning.
+# Is NCD a summary statistic? Why not use a more elaborate model, or machine learning?
 
-Yes, NCD statistics quantify summary aspects of the data. As with every summary statistic, some information is lost. In practice, we have found that for long-term balancing selection, extending hundreds of thousands to millions of years, NCD performs remarkably well without the need for complicated modeling and/or frameworks. For recent balancing selection, however (less than 1 mya), we recommend not using NCD, but instead perhaps something like what's described [here](https://onlinelibrary.wiley.com/doi/full/10.1111/1755-0998.13379).
+Yes, NCD statistics quantify summary aspects of the data. As with every summary statistic, some information is lost. In practice, we have found that for long-term balancing selection, extending hundreds of thousands to millions of years, NCD performs remarkably well without the need for complicated modeling and/or frameworks. For recent balancing selection, however (less than 1 mya), we recommend not using NCD, but instead perhaps a machine learning approach like the one described [here](https://onlinelibrary.wiley.com/doi/full/10.1111/1755-0998.13379).
