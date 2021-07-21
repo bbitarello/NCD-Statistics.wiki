@@ -1,0 +1,46 @@
+#FAQ
+
+*Do I really need to run simulations to use NCD?*
+
+There are (at least) two ways to use genome-wide scans for natural selection. Generally, you have a statistic of interest (e.g., NCD). You want to know whether your species of interest has any genomic windows that are suggestive of balancing selection. Below I describe two frequently used approaches:
+
+1) Outlier approach. 
+
+You calculate the statistic of interest for windows across the genome and decide on an arbitrary cut-off below/above which you consider the value 'significant'. What you are getting with this is an arbitrary set of the 'lowest p-value' windows in your genome of interest, i.e, how *uncommon* is this pattern you observe in the outlier windows. 
+
+Pros:
+-no need for simulations. In the absence of demographic information this might be crucial.
+-you will always have outlier windows, by definition
+
+Cons:
+-the cutoff is arbitrary
+-no information of amount of false positives amongst the 'outlier' windows
+-because outliers exist by definition, it follows that even in the complete absence of natural selection you would still have outlier windows.
+
+Advice:
+-if possible, run some simulations (see below)
+-if you can't run simulations, use the results carefully. Resist the urge to say that the outlier windows are 'targets of balancing selection'
+-as a sanity check, verify that your outlier windows don't have some other property (unrelated to natural selection) that might explain their ranking
+
+
+2) Simulation-based approach
+
+You calculate the statistic of interest for windows across the genome and run (neutral) simulations using demographic parameters that mimic the demographic history of your species of interest. Then, you use a cutoff based on what you observed in the simulations. For example, if the lowest NCD value you observe in the simulations is X then you could apply a cutoff of X to your empirical scan. What you are getting with this is a set of windows that is **unusual**, or unlikely to occur in the absence of selection. IF you want to be even more thorough you could also run simulations with selection, and that would allow you to do power analyses for the test in your species of interest.
+
+Pros:
+-non-arbitrary
+
+Cons:
+-highly dependent on the model and some of its parameters
+-more time consuming
+
+Advice:
+-make sure your model parameters allow you to recreate important patterns used in the statistics. E.g. for NCD2 that's the SFS and the number of fixed differences with a sister species
+-*usually* the most important parameters for NCD2 would be the divergence time from the sister species and a reasonable ballpark for historical effective population size
+
+Bottom line:
+Simulations allow for a less arbitrary approach, while outlier approaches are free from demographic model assumptions. If at all possible, you should run neutral simulations to have a sense of the statistic's behavior in your species of interest, and use that to inform your cutoff approach. A combined approach, as described in our paper, is a great choice.
+
+*I want to use NCD for my species of interest but I don't know how to run simulations.  Could you share msms commands you have used?*
+
+Yes! [Here](https://github.com/bbitarello/NCD-Statistics/blob/master/simulations/msms_commands.txt) they are. 
