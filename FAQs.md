@@ -11,17 +11,24 @@ You calculate the statistic of interest for windows across the genome and decide
 ### Pros:
 
 -no need for simulations. In the absence of demographic information this might be crucial.
+
 -you will always have outlier windows, by definition
+
+-it is a quick approach for, say, gene-set enrichment analyses such as the one done in [this MBE paper](https://academic.oup.com/mbe/article/30/7/1544/975154?login=true)
 
 ### Cons:
 
 -the cutoff is arbitrary
+
 -no information of amount of false positives amongst the 'outlier' windows
+
 -because outliers exist by definition, it follows that even in the complete absence of natural selection you would still have outlier windows.
 
 Advice:
 -if possible, run some simulations (see below)
+
 -if you can't run simulations, use the results carefully. Resist the urge to say that the outlier windows are 'targets of balancing selection'
+
 -as a sanity check, verify that your outlier windows don't have some other property (unrelated to natural selection) that might explain their ranking
 
 
