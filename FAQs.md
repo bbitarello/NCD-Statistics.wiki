@@ -39,12 +39,20 @@ You calculate the statistic of interest for windows across the genome and run (n
 ### Pros:
 -non-arbitrary
 
+-tells you how unexpected your empirical values are
+
+-allows you to explore and rule out possible confounding factors
+
 ### Cons:
+
 -highly dependent on the model and some of its parameters
+
 -more time consuming
 
 ### Advice:
+
 -make sure your model parameters allow you to recreate important patterns used in the statistics. E.g. for NCD2 that's the SFS and the number of fixed differences with a sister species
+
 -*usually* the most important parameters for NCD2 would be the divergence time from the sister species and a reasonable ballpark for historical effective population size
 
 ### Bottom line:
