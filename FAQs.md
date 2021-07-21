@@ -1,6 +1,6 @@
 # FAQ
 
-**Do I really need to run simulations to use NCD?**
+# Do I really need to run simulations to use NCD?
 
 There are (at least) two ways to use genome-wide scans for natural selection. Generally, you have a statistic of interest (e.g., NCD). You want to know whether your species of interest has any genomic windows that are suggestive of balancing selection. Below I describe two frequently used approaches:
 
@@ -43,6 +43,6 @@ You calculate the statistic of interest for windows across the genome and run (n
 ### Bottom line:
 Simulations allow for a less arbitrary approach, while outlier approaches are free from demographic model assumptions. If at all possible, you should run neutral simulations to have a sense of the statistic's behavior in your species of interest, and use that to inform your cutoff approach. A combined approach, as described in our paper, is a great choice.
 
-**I want to use NCD for my species of interest but I don't know how to run simulations.  Could you share the msms commands you used in the paper?**
+# I want to use NCD for my species of interest but I don't know how to run simulations.  Could you share the msms commands you used in the paper?
 
 Yes! [Here](https://github.com/bbitarello/NCD-Statistics/blob/master/simulations/msms_commands.txt) they are. 
