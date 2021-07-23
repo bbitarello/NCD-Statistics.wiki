@@ -1,4 +1,4 @@
-# FAQ
+# FAQs
 
 # Do I really need to run simulations to use NCD?
 
@@ -78,7 +78,9 @@ Because NCD focuses on long-term balancing selection, we assume that allele freq
 
 # Do I need to use msms? Can I use another simulator?
 
-No, you don't. We used msms because it is a time-efficient coalescent simulator framework that also allows for selection to be included. We needed to be able to include selection for the power analyses. If you want to do this as well,  I still recommend it. Other alternatives are Slim (1,2,3). But if you just want to run neutral simulations you have many options, including the original ms, upon which msms was developed. If you do decide to use msms, [here it is](https://www.mabs.at/ewing/msms/index.shtml). There is also an R package that runs msms called [coala](https://github.com/statgenlmu/coala). 
+No, you don't. We used msms because it is a time-efficient coalescent simulator framework that also allows for selection to be included. We needed to be able to include selection for the power analyses. If you want to do this as well,  I still recommend it. An alternative is SLIM (1,2,3). But if you just want to run neutral simulations you have many options, including the original ms, upon which msms was developed. If you do decide to use msms, [here it is](https://www.mabs.at/ewing/msms/index.shtml). There is also an R package that runs msms called [coala](https://github.com/statgenlmu/coala). 
+
+Also, msms hasn't been updated in a long time, so you should consider using MSprime (if only simulating neutrality) or SLIM (if you want to include selection). This [community-maintained library of population genetic models](https://elifesciences.org/articles/54967) is amazing!.
 
 # I am still having trouble. Can I email you?
 
